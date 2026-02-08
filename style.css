@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+}
+
+/* 🌸 LANDING PAGE */
+#landing {
+  height: 100vh;
+  background-color: #ffc0cb;
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(255,255,255,0.25) 0,
+    rgba(255,255,255,0.25) 12px,
+    transparent 12px,
+    transparent 24px
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 💌 CENTER BOX */
+.box {
+  background: white;
+  padding: 40px 50px;
+  border-radius: 22px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+  max-width: 420px;
+}
+
+/* TEXT */
+.box h2 {
+  margin-bottom: 12px;
+  font-size: 24px;
+}
+
+#loveText {
+  font-size: 17px;
+  margin-bottom: 25px;
+  color: #555;
+}
+
+/* ❤️ BUTTONS CONTAINER */
+.buttons {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin-top: 10px;
+}
+
+/* COMMON BUTTON STYLE */
+button {
+  padding: 12px 26px;
+  font-size: 16px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* YES BUTTON */
+#yesBtn {
+  background: #ff69b4;
+  color: white;
+}
+
+#yesBtn:hover {
+  transform: scale(1.08);
+}
+
+/* NO BUTTON */
+#noBtn {
+  background: #e0e0e0;
+  color: #333;
+  position: relative; /* IMPORTANT */
+}
+
+/* 💖 LOVE PAGE */
+#lovePage {
+  display: none;
+  min-height: 100vh;
+  background: #ffe4ec;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* 💓 HEART */
+.heart {
+  width: 120px;
+  height: 120px;
+  background: hotpink;
+  margin: 0 auto 30px;
+  position: relative;
+  transform: rotate(-45deg);
+  animation: beat 1.5s infinite;
+}
+
+.heart::before,
+.heart::after {
+  content: "";
+  width: 120px;
+  height: 120px;
+  background: hotpink;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.heart::before {
+  top: -60px;
+  left: 0;
+}
+
+.heart::after {
+  top: 0;
+  left: 60px;
+}
+
+@keyframes beat {
+  0%, 100% {
+    transform: scale(1) rotate(-45deg);
+  }
+  50% {
+    transform: scale(1.12) rotate(-45deg);
+  }
+}
+
+/* LOVE TEXT */
+.loveLine {
+  font-size: 26px;
+  color: #d63384;
+  margin: 20px 0;
+}
+
+/* HUG IMAGE */
+.hug {
+  width: 200px;
+  display: block;
+  margin: 30px auto;
+}
+
+/* ENDING TEXT */
+.ending {
+  font-size: 18px;
+  color: #444;
+  margin-top: 20px;
+}
+
+/* 📱 MOBILE FRIENDLY */
+@media (max-width: 600px) {
+  .box {
+    padding: 30px;
+    margin: 20px;
+  }
+
+  .loveLine {
+    font-size: 22px;
+  }
+}
